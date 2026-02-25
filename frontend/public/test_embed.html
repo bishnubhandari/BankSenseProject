@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bank Website Integration Test</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+            color: #333;
+        }
+        .header {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        .content {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        code {
+            background: #eee;
+            padding: 2px 5px;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Mock Bank Website</h1>
+        <p>This page simulates a bank's website integrating the chatbot.</p>
+    </div>
+    
+    <div class="content">
+        <h2>Welcome to Our Bank</h2>
+        <p>This is a demonstration of how the chatbot widget appears on a client website.</p>
+        <p>Look for the floating chat button in the bottom-right corner!</p>
+        
+        <h3>Integration Code:</h3>
+        <pre style="background: #2d3748; color: #fff; padding: 15px; border-radius: 8px; overflow-x: auto;">
+&lt;script 
+  src="http://localhost:3000/embed.js" 
+  data-bank-id="siddhartha-bank"
+  data-base-url="http://localhost:3000"
+&gt;&lt;/script&gt;
+        </pre>
+    </div>
+
+    <!-- Integration Script -->
+    <script src="http://localhost:3000/embed.js" data-bank-id="siddhartha-bank" data-base-url="http://localhost:3000"></script>
+</body>
+</html>

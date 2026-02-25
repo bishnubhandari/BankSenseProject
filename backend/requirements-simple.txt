@@ -1,0 +1,32 @@
+# Simplified requirements for Python 3.13 compatibility
+# Core web framework
+fastapi==0.124.0
+uvicorn[standard]==0.38.0
+python-multipart==0.0.12
+
+# Database (SQLite - no compilation needed)
+sqlalchemy==2.0.36
+aiosqlite==0.20.0
+
+# Web Scraping
+beautifulsoup4==4.12.3
+requests==2.32.3
+lxml-html-clean==0.4.1
+html5lib==1.1
+
+# PDF Processing  
+pypdf==5.1.0
+
+# Utilities
+python-dotenv==1.0.1
+pydantic==2.12.5
+pydantic-settings==2.8.2
+
+# LLM (using requests for API calls - no complex dependencies)
+httpx==0.28.1
+
+# Vector Store (simplified)
+chromadb==0.5.23
+
+# Sentence transformers for embeddings
+sentence-transformers==3.3.1
